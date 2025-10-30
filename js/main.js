@@ -1,1 +1,1 @@
-console.log("JS 동작 확인!");
+console.log("첫 페이지 JS 확인");

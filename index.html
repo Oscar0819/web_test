@@ -3,52 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>연습 페이지</title>
+  <title>연습 페이지 – 첫 페이지</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+  <!-- Header + Navigation -->
   <header>
     <nav>
       <ul class="nav-list">
-        <li><a href="#">홈</a></li>
-        <li><a href="#">소개</a></li>
-        <li><a href="#">서비스</a></li>
-        <li><a href="#">문의</a></li>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="about.html">소개</a></li>
+        <li><a href="services.html">서비스</a></li>
+        <li><a href="contact.html">문의</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>반응형 웹 연습</h1>
-      <p>HTML + CSS 기본 구조 연습 페이지입니다.</p>
-      <button onclick="alert('버튼 클릭!')">버튼</button>
-    </section>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>반응형 웹 연습</h1>
+    <p>HTML + CSS + JS를 활용한 첫 페이지 예시입니다.</p>
+    <button onclick="alert('버튼 클릭!')">버튼</button>
+  </section>
 
-    <section class="cards">
-        <div class="card">
-            <h3>카드 1</h3>
-            <p>내용 1</p>
-        </div>
-        <div class="card">
-            <h3>카드 2</h3>
-            <p>내용 2</p>
-        </div>
-        <div class="card">
-            <h3>카드 3</h3>
-            <p>내용 3</p>
-        </div>
-    </section>
+  <!-- Cards Section -->
+  <section class="cards">
+    <div class="card">
+      <h3>카드 1</h3>
+      <p>설명 내용 1</p>
+    </div>
+    <div class="card">
+      <h3>카드 2</h3>
+      <p>설명 내용 2</p>
+    </div>
+    <div class="card">
+      <h3>카드 3</h3>
+      <p>설명 내용 3</p>
+    </div>
+  </section>
 
-    <section class="content">
-      <h2>섹션 제목</h2>
-      <p>여기에 내용이 들어갑니다.</p>
-    </section>
-  </main>
-
+  <!-- Footer -->
   <footer>
-    <p class="content">&copy; 2025 My Practice</p>
+    <p>&copy; 2025 My Practice</p>
   </footer>
 
   <script src="js/main.js"></script>
